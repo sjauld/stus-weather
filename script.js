@@ -14,7 +14,8 @@ class WeatherApp {
             'Gold Coast': { lat: -28.0167, lon: 153.4000 },
             'Newcastle': { lat: -32.9283, lon: 151.7817 },
             'Wollongong': { lat: -34.4251, lon: 150.8931 },
-            'Chennai': { lat: 13.0827, lon: 80.2707 }
+            'Chennai': { lat: 13.0827, lon: 80.2707 },
+            'London': { lat: 51.509865, lon: 0.000 },
         };
 
         this.weatherCodes = {
