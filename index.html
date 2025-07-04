@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stu's Weather 🌴</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="neon-grid"></div>
+    <div class="container">
+        <header class="header">
+            <h1 class="neon-title">
+                <span class="glitch" data-text="STU'S WEATHER">STU'S WEATHER</span>
+            </h1>
+            <p class="subtitle">🌴 Your retro weather companion 🌴</p>
+        </header>
+
+        <div class="controls">
+            <div class="city-selector">
+                <label for="citySelect" class="neon-label">SELECT DESTINATION:</label>
+                <select id="citySelect" class="neon-select">
+                    <option value="">Choose a city...</option>
+                </select>
+            </div>
+            <button id="getWeatherBtn" class="neon-button" disabled>
+                <span>GET WEATHER</span>
+            </button>
+        </div>
+
+        <div id="weatherDisplay" class="weather-display hidden">
+            <div class="weather-card">
+                <div class="weather-header">
+                    <h2 id="cityName" class="city-name"></h2>
+                    <div id="currentTime" class="current-time"></div>
+                </div>
+                
+                <div class="weather-content">
+                    <div class="temperature-section">
+                        <div class="main-temp">
+                            <span id="currentTemp" class="current-temp"></span>
+                            <span class="temp-unit">°C</span>
+                        </div>
+                        <div class="temp-range">
+                            <span id="minTemp" class="min-temp"></span>° / <span id="maxTemp" class="max-temp"></span>°
+                        </div>
+                    </div>
+
+                    <div class="weather-info">
+                        <div class="weather-icon">
+                            <span id="weatherIcon" class="icon"></span>
+                        </div>
+                        <div class="weather-description">
+                            <div id="weatherDescription" class="description"></div>
+                            <div id="weatherVibe" class="vibe"></div>
+                        </div>
+                    </div>
+
+                    <div class="weather-details">
+                        <div class="detail-item">
+                            <span class="detail-label">PRECIPITATION:</span>
+                            <span id="precipitation" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">WIND SPEED:</span>
+                            <span id="windSpeed" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">SUNRISE:</span>
+                            <span id="sunrise" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">SUNSET:</span>
+                            <span id="sunset" class="detail-value"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="errorDisplay" class="error-display hidden">
+            <div class="error-message">
+                <span class="error-icon">⚠️</span>
+                <span id="errorText"></span>
+            </div>
+        </div>
+
+        <div id="loadingDisplay" class="loading-display hidden">
+            <div class="loading-spinner"></div>
+            <div class="loading-text">ACCESSING WEATHER DATA...</div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Powered by OpenMeteo API • Made with ❤️ in the 80s spirit</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
